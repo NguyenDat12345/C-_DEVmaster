@@ -1,0 +1,15 @@
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\bin\Debug\net8.0\Excercise.exe
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\bin\Debug\net8.0\Excercise.deps.json
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\bin\Debug\net8.0\Excercise.runtimeconfig.json
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\bin\Debug\net8.0\Excercise.dll
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\bin\Debug\net8.0\Excercise.pdb
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\Excercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\Excercise.AssemblyInfoInputs.cache
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\Excercise.AssemblyInfo.cs
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\Excercise.csproj.CoreCompileInputs.cache
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\Excercise.sourcelink.json
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\Excercise.dll
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\refint\Excercise.dll
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\Excercise.pdb
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\Excercise.genruntimeconfig.cache
+C:\C#-DEVmaster\Lesson5_devmaster\Excercise\obj\Debug\net8.0\ref\Excercise.dll

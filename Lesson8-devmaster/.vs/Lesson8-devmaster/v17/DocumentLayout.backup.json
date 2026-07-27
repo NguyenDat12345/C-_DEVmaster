@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#-DEVmaster\\Lesson8-devmaster\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D0E9B20-3BCB-4D76-B289-740C99AA37B2}|Lesson8-devmaster\\Lesson8-devmaster.csproj|c:\\c#-devmaster\\lesson8-devmaster\\lesson8-devmaster\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D0E9B20-3BCB-4D76-B289-740C99AA37B2}|Lesson8-devmaster\\Lesson8-devmaster.csproj|solutionrelative:lesson8-devmaster\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F6D06BF-E01A-4CAA-B32E-A2CABFDC4EEC}|Lab8_2\\Lab8_2.csproj|c:\\c#-devmaster\\lesson8-devmaster\\lab8_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F6D06BF-E01A-4CAA-B32E-A2CABFDC4EEC}|Lab8_2\\Lab8_2.csproj|solutionrelative:lab8_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01A3EFB3-58CC-43C1-B62F-F486AD043386}|Lab8_3\\Lab8_3.csproj|c:\\c#-devmaster\\lesson8-devmaster\\lab8_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A3EFB3-58CC-43C1-B62F-F486AD043386}|Lab8_3\\Lab8_3.csproj|solutionrelative:lab8_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E87E7B9-50B5-47C4-B8C1-3459C16BB1E0}|Lab8_1\\Lab8_1.csproj|c:\\c#-devmaster\\lesson8-devmaster\\lab8_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E87E7B9-50B5-47C4-B8C1-3459C16BB1E0}|Lab8_1\\Lab8_1.csproj|solutionrelative:lab8_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F6D06BF-E01A-4CAA-B32E-A2CABFDC4EEC}|Lab8_2\\Lab8_2.csproj|c:\\c#-devmaster\\lesson8-devmaster\\lab8_2\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F6D06BF-E01A-4CAA-B32E-A2CABFDC4EEC}|Lab8_2\\Lab8_2.csproj|solutionrelative:lab8_2\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D0E9B20-3BCB-4D76-B289-740C99AA37B2}|Lesson8-devmaster\\Lesson8-devmaster.csproj|c:\\c#-devmaster\\lesson8-devmaster\\lesson8-devmaster\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D0E9B20-3BCB-4D76-B289-740C99AA37B2}|Lesson8-devmaster\\Lesson8-devmaster.csproj|solutionrelative:lesson8-devmaster\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lab8_1\\Program.cs",
+              "RelativeDocumentMoniker": "Lab8_1\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lab8_1\\Program.cs",
+              "RelativeToolTip": "Lab8_1\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T04:11:42.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lab8_2\\Program.cs",
+              "RelativeDocumentMoniker": "Lab8_2\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lab8_2\\Program.cs",
+              "RelativeToolTip": "Lab8_2\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T04:11:37.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lab8_2\\Order.cs",
+              "RelativeDocumentMoniker": "Lab8_2\\Order.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lab8_2\\Order.cs",
+              "RelativeToolTip": "Lab8_2\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T04:11:36.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lab8_3\\Program.cs",
+              "RelativeDocumentMoniker": "Lab8_3\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lab8_3\\Program.cs",
+              "RelativeToolTip": "Lab8_3\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T04:11:31.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\Book.cs",
+              "RelativeDocumentMoniker": "Lesson8-devmaster\\Book.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\Book.cs",
+              "RelativeToolTip": "Lesson8-devmaster\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T04:01:09.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson8-devmaster\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\Program.cs",
+              "RelativeToolTip": "Lesson8-devmaster\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T03:53:05.57Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

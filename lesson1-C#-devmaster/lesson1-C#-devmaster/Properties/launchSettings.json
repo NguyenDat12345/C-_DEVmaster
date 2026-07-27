@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "lesson1-C#-devmaster": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

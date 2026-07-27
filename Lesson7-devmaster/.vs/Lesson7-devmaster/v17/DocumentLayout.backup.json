@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#-DEVmaster\\Lesson7-devmaster\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62F2311D-5009-4779-8625-2221D893603D}|Lesson7-devmaster\\Lesson7-devmaster.csproj|c:\\c#-devmaster\\lesson7-devmaster\\lesson7-devmaster\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62F2311D-5009-4779-8625-2221D893603D}|Lesson7-devmaster\\Lesson7-devmaster.csproj|solutionrelative:lesson7-devmaster\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAC0F1A3-817F-482E-A082-9BE50E2D5BA5}|Lab7_1\\Lab7_1.csproj|c:\\c#-devmaster\\lesson7-devmaster\\lab7_1\\dev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAC0F1A3-817F-482E-A082-9BE50E2D5BA5}|Lab7_1\\Lab7_1.csproj|solutionrelative:lab7_1\\dev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dev.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson7-devmaster\\Lab7_1\\Dev.cs",
+              "RelativeDocumentMoniker": "Lab7_1\\Dev.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson7-devmaster\\Lab7_1\\Dev.cs",
+              "RelativeToolTip": "Lab7_1\\Dev.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T02:34:49.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson7-devmaster\\Lesson7-devmaster\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson7-devmaster\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson7-devmaster\\Lesson7-devmaster\\Program.cs*",
+              "RelativeToolTip": "Lesson7-devmaster\\Program.cs*",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAwHQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T02:31:36.088Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

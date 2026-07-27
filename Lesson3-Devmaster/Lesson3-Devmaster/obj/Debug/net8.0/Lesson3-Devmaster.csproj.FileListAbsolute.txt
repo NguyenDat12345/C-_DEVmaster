@@ -1,0 +1,15 @@
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\bin\Debug\net8.0\Lesson3-Devmaster.exe
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\bin\Debug\net8.0\Lesson3-Devmaster.deps.json
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\bin\Debug\net8.0\Lesson3-Devmaster.runtimeconfig.json
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\bin\Debug\net8.0\Lesson3-Devmaster.dll
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\bin\Debug\net8.0\Lesson3-Devmaster.pdb
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\Lesson3-Devmaster.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\Lesson3-Devmaster.AssemblyInfoInputs.cache
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\Lesson3-Devmaster.AssemblyInfo.cs
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\Lesson3-Devmaster.csproj.CoreCompileInputs.cache
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\Lesson3-Devmaster.sourcelink.json
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\Lesson3-Devmaster.dll
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\refint\Lesson3-Devmaster.dll
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\Lesson3-Devmaster.pdb
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\Lesson3-Devmaster.genruntimeconfig.cache
+C:\C#-DEVmaster\Lesson3-Devmaster\Lesson3-Devmaster\obj\Debug\net8.0\ref\Lesson3-Devmaster.dll

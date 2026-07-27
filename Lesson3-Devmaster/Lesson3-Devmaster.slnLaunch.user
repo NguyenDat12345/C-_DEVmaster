@@ -1,0 +1,12 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Lab3_1\\Lab3_1.csproj",
+        "Action": "Start",
+        "DebugTarget": "Lab3_1"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "KnAzPpwATFc=",
+  "success": true,
+  "projectFilePath": "C:\\C#-DEVmaster\\Lesson3-Devmaster\\Lab3_2\\Lab3_2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dat70\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\bin\Debug\net8.0\Lesson2-Lab2.1.exe
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\bin\Debug\net8.0\Lesson2-Lab2.1.deps.json
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\bin\Debug\net8.0\Lesson2-Lab2.1.runtimeconfig.json
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\bin\Debug\net8.0\Lesson2-Lab2.1.dll
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\bin\Debug\net8.0\Lesson2-Lab2.1.pdb
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\Lesson2-Lab2.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\Lesson2-Lab2.1.AssemblyInfoInputs.cache
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\Lesson2-Lab2.1.AssemblyInfo.cs
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\Lesson2-Lab2.1.csproj.CoreCompileInputs.cache
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\Lesson2-Lab2.1.dll
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\refint\Lesson2-Lab2.1.dll
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\Lesson2-Lab2.1.pdb
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\Lesson2-Lab2.1.genruntimeconfig.cache
+C:\C#-DEVmaster\Lesson2-C#-devmaster\Lesson2-Lab2.1\obj\Debug\net8.0\ref\Lesson2-Lab2.1.dll

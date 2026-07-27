@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#-DEVmaster\\Lesson4-devmaster\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C13FC39F-142B-402D-A3D2-E2C244E7DC75}|Lesson4-devmaster\\Lesson4-devmaster.csproj|c:\\c#-devmaster\\lesson4-devmaster\\lesson4-devmaster\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13FC39F-142B-402D-A3D2-E2C244E7DC75}|Lesson4-devmaster\\Lesson4-devmaster.csproj|solutionrelative:lesson4-devmaster\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13FC39F-142B-402D-A3D2-E2C244E7DC75}|Lesson4-devmaster\\Lesson4-devmaster.csproj|c:\\c#-devmaster\\lesson4-devmaster\\lesson4-devmaster\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13FC39F-142B-402D-A3D2-E2C244E7DC75}|Lesson4-devmaster\\Lesson4-devmaster.csproj|solutionrelative:lesson4-devmaster\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13FC39F-142B-402D-A3D2-E2C244E7DC75}|Lesson4-devmaster\\Lesson4-devmaster.csproj|c:\\c#-devmaster\\lesson4-devmaster\\lesson4-devmaster\\kethua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13FC39F-142B-402D-A3D2-E2C244E7DC75}|Lesson4-devmaster\\Lesson4-devmaster.csproj|solutionrelative:lesson4-devmaster\\kethua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson4-devmaster\\Lesson4-devmaster\\Employee.cs",
+              "RelativeDocumentMoniker": "Lesson4-devmaster\\Employee.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson4-devmaster\\Lesson4-devmaster\\Employee.cs",
+              "RelativeToolTip": "Lesson4-devmaster\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T12:50:10.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KeThua.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson4-devmaster\\Lesson4-devmaster\\KeThua.cs",
+              "RelativeDocumentMoniker": "Lesson4-devmaster\\KeThua.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson4-devmaster\\Lesson4-devmaster\\KeThua.cs",
+              "RelativeToolTip": "Lesson4-devmaster\\KeThua.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T12:07:30.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson4-devmaster\\Lesson4-devmaster\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson4-devmaster\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson4-devmaster\\Lesson4-devmaster\\Program.cs",
+              "RelativeToolTip": "Lesson4-devmaster\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T11:53:03.179Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Xp60RuODBmc=",
+  "success": true,
+  "projectFilePath": "C:\\C#-DEVmaster\\Lesson5_devmaster\\Lab5_1\\Lab5_1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dat70\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

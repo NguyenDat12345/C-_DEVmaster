@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#-DEVmaster\\Lesson3-Devmaster\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCC0AEF9-A04C-4597-BB11-03A5E974C951}|Lab3_3\\Lab3_3.csproj|c:\\c#-devmaster\\lesson3-devmaster\\lab3_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCC0AEF9-A04C-4597-BB11-03A5E974C951}|Lab3_3\\Lab3_3.csproj|solutionrelative:lab3_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCC0AEF9-A04C-4597-BB11-03A5E974C951}|Lab3_3\\Lab3_3.csproj|c:\\c#-devmaster\\lesson3-devmaster\\lab3_3\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCC0AEF9-A04C-4597-BB11-03A5E974C951}|Lab3_3\\Lab3_3.csproj|solutionrelative:lab3_3\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCC0AEF9-A04C-4597-BB11-03A5E974C951}|Lab3_3\\Lab3_3.csproj|c:\\c#-devmaster\\lesson3-devmaster\\lab3_3\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCC0AEF9-A04C-4597-BB11-03A5E974C951}|Lab3_3\\Lab3_3.csproj|solutionrelative:lab3_3\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson3-Devmaster\\Lab3_3\\Program.cs",
+              "RelativeDocumentMoniker": "Lab3_3\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson3-Devmaster\\Lab3_3\\Program.cs",
+              "RelativeToolTip": "Lab3_3\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T03:43:14.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson3-Devmaster\\Lab3_3\\StudentModel.cs",
+              "RelativeDocumentMoniker": "Lab3_3\\StudentModel.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson3-Devmaster\\Lab3_3\\StudentModel.cs",
+              "RelativeToolTip": "Lab3_3\\StudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T03:28:44.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson3-Devmaster\\Lab3_3\\Student.cs",
+              "RelativeDocumentMoniker": "Lab3_3\\Student.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson3-Devmaster\\Lab3_3\\Student.cs",
+              "RelativeToolTip": "Lab3_3\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T03:28:16.276Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

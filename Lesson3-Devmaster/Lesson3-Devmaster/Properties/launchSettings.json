@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Lesson3-Devmaster": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
