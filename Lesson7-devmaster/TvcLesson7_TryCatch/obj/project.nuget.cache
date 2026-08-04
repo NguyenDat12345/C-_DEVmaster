@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "JB7tCSK9yA4=",
+  "success": true,
+  "projectFilePath": "C:\\C#-DEVmaster\\Lesson7-devmaster\\TvcLesson7_TryCatch\\TvcLesson7_TryCatch.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dat70\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

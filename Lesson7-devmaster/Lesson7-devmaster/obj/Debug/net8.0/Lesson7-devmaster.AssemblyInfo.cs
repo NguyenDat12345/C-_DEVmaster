@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lesson7-devmaster")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+721db68a931d694c61e9f71fdcfcada9df813460")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+97fda45792c30f293be69a2d9ceca3b897eda5c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lesson7-devmaster")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lesson7-devmaster")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

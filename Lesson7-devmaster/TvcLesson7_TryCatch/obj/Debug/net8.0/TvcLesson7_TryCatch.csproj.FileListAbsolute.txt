@@ -1,0 +1,15 @@
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\bin\Debug\net8.0\TvcLesson7_TryCatch.exe
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\bin\Debug\net8.0\TvcLesson7_TryCatch.deps.json
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\bin\Debug\net8.0\TvcLesson7_TryCatch.runtimeconfig.json
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\bin\Debug\net8.0\TvcLesson7_TryCatch.dll
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\bin\Debug\net8.0\TvcLesson7_TryCatch.pdb
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\TvcLesson7_TryCatch.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\TvcLesson7_TryCatch.AssemblyInfoInputs.cache
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\TvcLesson7_TryCatch.AssemblyInfo.cs
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\TvcLesson7_TryCatch.csproj.CoreCompileInputs.cache
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\TvcLesson7_TryCatch.sourcelink.json
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\TvcLesson7_TryCatch.dll
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\refint\TvcLesson7_TryCatch.dll
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\TvcLesson7_TryCatch.pdb
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\TvcLesson7_TryCatch.genruntimeconfig.cache
+C:\C#-DEVmaster\Lesson7-devmaster\TvcLesson7_TryCatch\obj\Debug\net8.0\ref\TvcLesson7_TryCatch.dll

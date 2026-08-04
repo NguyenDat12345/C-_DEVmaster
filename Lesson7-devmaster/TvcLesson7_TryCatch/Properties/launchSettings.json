@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TvcLesson7_TryCatch": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

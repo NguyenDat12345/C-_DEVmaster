@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\C#-DEVmaster\\Lesson6_devmaster\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D9AA17B9-06CF-4B4B-9B4A-69ACD4C734ED}|Bai6.1\\Bai6.1.csproj|c:\\c#-devmaster\\lesson6_devmaster\\bai6.1\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AA17B9-06CF-4B4B-9B4A-69ACD4C734ED}|Bai6.1\\Bai6.1.csproj|solutionrelative:bai6.1\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AA17B9-06CF-4B4B-9B4A-69ACD4C734ED}|Bai6.1\\Bai6.1.csproj|c:\\c#-devmaster\\lesson6_devmaster\\bai6.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AA17B9-06CF-4B4B-9B4A-69ACD4C734ED}|Bai6.1\\Bai6.1.csproj|solutionrelative:bai6.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8F7F5C0C-8461-4CBC-8A29-C436CFF5717C}|Lab6_2\\Lab6_2.csproj|c:\\c#-devmaster\\lesson6_devmaster\\lab6_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8F7F5C0C-8461-4CBC-8A29-C436CFF5717C}|Lab6_2\\Lab6_2.csproj|solutionrelative:lab6_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -35,6 +43,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson6_devmaster\\Bai6.1\\Book.cs",
+              "RelativeDocumentMoniker": "Bai6.1\\Book.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson6_devmaster\\Bai6.1\\Book.cs",
+              "RelativeToolTip": "Bai6.1\\Book.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T12:48:05.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson6_devmaster\\Bai6.1\\Program.cs",
+              "RelativeDocumentMoniker": "Bai6.1\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\Lesson6_devmaster\\Bai6.1\\Program.cs",
+              "RelativeToolTip": "Bai6.1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T12:47:42.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson6_devmaster\\Lab6_2\\Program.cs",
               "RelativeDocumentMoniker": "Lab6_2\\Program.cs",
@@ -47,7 +81,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson6_devmaster\\Lesson6_List\\Student.cs",
               "RelativeDocumentMoniker": "Lesson6_List\\Student.cs",
@@ -55,11 +89,12 @@
               "RelativeToolTip": "Lesson6_List\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-28T14:05:39.731Z"
+              "WhenOpened": "2026-07-28T14:05:39.731Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\C#-DEVmaster\\Lesson6_devmaster\\Lesson6_List\\Program.cs",
               "RelativeDocumentMoniker": "Lesson6_List\\Program.cs",
@@ -67,7 +102,8 @@
               "RelativeToolTip": "Lesson6_List\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-28T14:05:23.925Z"
+              "WhenOpened": "2026-07-28T14:05:23.925Z",
+              "EditorCaption": ""
             }
           ]
         }

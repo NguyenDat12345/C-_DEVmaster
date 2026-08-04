@@ -1,107 +1,61 @@
-﻿using System;
-namespace Mark
+﻿//Sử dụng namespace để tổ chức mã nguồn và tránh xung đột tên lớp trong C#. 
+
+using Electronic.Sony;
+using Hr = HumanResourse;
+
+using ES = Electronic.Samsung;
+
+namespace Lesson_7
 {
-    class InvalidMarkException : Exception
-    {
-        public InvalidMarkException(string? message) : base(message)
-        {
-        }
-    }
-
-    class Student
-    {
-        public int Id { get; set; }
-        public string Name { get; set; }
-        public float TheoryMark { get; set; }
-        public float LabMark { get; set; }
-
-        public Student(int id, string name, float theoryMark, float labMark)
-        {
-            // Kiểm tra điểm lý thuyết
-            if (theoryMark < 0 || theoryMark > 10)
-            {
-                throw new InvalidMarkException(
-                    $"Điểm lý thuyết không hợp lệ: {theoryMark}. " +
-                    "Điểm phải nằm trong khoảng từ 0 đến 10.");
-            }
-
-            // Kiểm tra điểm thực hành
-            if (labMark < 0 || labMark > 10)
-            {
-                throw new InvalidMarkException(
-                    $"Điểm thực hành không hợp lệ: {labMark}. " +
-                    "Điểm phải nằm trong khoảng từ 0 đến 10.");
-            }
-
-            Id = id;
-            Name = name;
-            TheoryMark = theoryMark;
-            LabMark = labMark;
-        }
-
-    }
-
     class Program
     {
         static void Main(string[] args)
         {
-            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("Namespace: ");
+            Hr.Emlployee emlployee = new Hr.Emlployee("John Doe", 30, "Software Engineer");
+            emlployee.DisplayInfo();
 
-            Console.WriteLine("=== Quản lý sinh viên ===");
+            Console.WriteLine("TV: ");
+            Electronic.TV tv = new Electronic.TV();
+            tv.Display();
 
-            // Hợp lệ
-            try
-            {
-                Student student1 = new Student(1, "Nguyễn Văn A", 8.5f, 9.0f);
-                Console.WriteLine("Tạo sinh viên thành công:" + student1);
-            }
-            catch (InvalidMarkException ex)
-            {
-                Console.WriteLine("Lỗi: " + ex.Message);
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine("Lỗi không xác định: " + ex.Message);
-            }
+            // Sử dụng namespace lồng nhau
+            //cách 1
+            Electronic.Sony.XperiaZ sonyTv = new Electronic.Sony.XperiaZ();
+            sonyTv.Display();
 
-            Console.WriteLine();
+            Electronic.Samsung.Galaxy5 samsungTv = new Electronic.Samsung.Galaxy5();
+            samsungTv.Display();
 
-            // Điểm lí thuyết > 10
-            try
-            {
-                Student st2 = new Student(2, "Trần Thị B", 11.0f, 8.0f);
-                Console.WriteLine("Tạo sinh viên thành công:" + st2);
-            }catch (InvalidMarkException ex)
-            {
-                Console.WriteLine("Lỗi: " + ex.Message);
-            }
-            Console.WriteLine();
+            //cách 2
+            XperiaZ sonyTv2 = new Electronic.Sony.XperiaZ();
+            sonyTv2.Display();
 
-            // Điểm thực hành < 0
-            try
-            {
-                Student st3 = new Student(3, "Lê Văn C", 7.0f, -2.0f);
-                Console.WriteLine("Tạo sinh viên thành công:" + st3);
-            }
-            catch (InvalidMarkException ex)
-            {
-                Console.WriteLine("Lỗi: " + ex.Message);
-            }
+            //cách 3 dùng bí danh (alias) cho namespace
+            ES.Galaxy5 samsungTV = new ES.Galaxy5();
+            samsungTV.Display();
+        }
+    }
+}
 
-            // cả 2 điểm đều sai
-            try
-            {
-                Student st4 = new Student(3, "Lê Văn C", -1.0f, 12.0f);
-                Console.WriteLine("Tạo sinh viên thành công:" + st4);
-            }
-            catch (InvalidMarkException ex)
-            {
-                Console.WriteLine("Lỗi: " + ex.Message);
-            }
+//tạo một namespace có tên là HumanResourse, trong đó chứa lớp Emlployee. Lớp Emlployee có các thuộc tính Name, Age và Position, cùng với một phương thức DisplayInfo để hiển thị thông tin của nhân viên.
+namespace HumanResourse
+{
+    class Emlployee
+    {
+        public string Name { get; set; }
+        public int Age { get; set; }
+        public string Position { get; set; }
+        public Emlployee(string name, int age, string position)
+        {
+            Name = name;
+            Age = age;
+            Position = position;
+        }
 
-            Console.WriteLine("\n=== Kết thúc chương trình ===");
-
-            Console.ReadKey();
+        public void DisplayInfo()
+        {
+            Console.WriteLine($"Name: {Name}, Age: {Age}, Position: {Position}");
         }
     }
 }
