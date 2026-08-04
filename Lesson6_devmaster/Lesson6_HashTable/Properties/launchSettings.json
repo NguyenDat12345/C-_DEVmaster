@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Lesson6_HashTable": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

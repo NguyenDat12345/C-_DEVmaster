@@ -1,0 +1,15 @@
+C:\C#-DEVmaster\Lesson6_devmaster\Student\bin\Debug\net8.0\Leston6_ArrayListObject.exe
+C:\C#-DEVmaster\Lesson6_devmaster\Student\bin\Debug\net8.0\Leston6_ArrayListObject.deps.json
+C:\C#-DEVmaster\Lesson6_devmaster\Student\bin\Debug\net8.0\Leston6_ArrayListObject.runtimeconfig.json
+C:\C#-DEVmaster\Lesson6_devmaster\Student\bin\Debug\net8.0\Leston6_ArrayListObject.dll
+C:\C#-DEVmaster\Lesson6_devmaster\Student\bin\Debug\net8.0\Leston6_ArrayListObject.pdb
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\Leston6_ArrayListObject.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\Leston6_ArrayListObject.AssemblyInfoInputs.cache
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\Leston6_ArrayListObject.AssemblyInfo.cs
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\Leston6_ArrayListObject.csproj.CoreCompileInputs.cache
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\Leston6_ArrayListObject.sourcelink.json
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\Leston6_ArrayListObject.dll
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\refint\Leston6_ArrayListObject.dll
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\Leston6_ArrayListObject.pdb
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\Leston6_ArrayListObject.genruntimeconfig.cache
+C:\C#-DEVmaster\Lesson6_devmaster\Student\obj\Debug\net8.0\ref\Leston6_ArrayListObject.dll

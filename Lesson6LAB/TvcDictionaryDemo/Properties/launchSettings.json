@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TvcDictionaryDemo": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

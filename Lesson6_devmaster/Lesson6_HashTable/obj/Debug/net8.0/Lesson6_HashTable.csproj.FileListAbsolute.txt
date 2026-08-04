@@ -1,0 +1,15 @@
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\bin\Debug\net8.0\Lesson6_HashTable.exe
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\bin\Debug\net8.0\Lesson6_HashTable.deps.json
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\bin\Debug\net8.0\Lesson6_HashTable.runtimeconfig.json
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\bin\Debug\net8.0\Lesson6_HashTable.dll
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\bin\Debug\net8.0\Lesson6_HashTable.pdb
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\Lesson6_HashTable.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\Lesson6_HashTable.AssemblyInfoInputs.cache
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\Lesson6_HashTable.AssemblyInfo.cs
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\Lesson6_HashTable.csproj.CoreCompileInputs.cache
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\Lesson6_HashTable.sourcelink.json
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\Lesson6_HashTable.dll
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\refint\Lesson6_HashTable.dll
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\Lesson6_HashTable.pdb
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\Lesson6_HashTable.genruntimeconfig.cache
+C:\C#-DEVmaster\Lesson6_devmaster\Lesson6_HashTable\obj\Debug\net8.0\ref\Lesson6_HashTable.dll
