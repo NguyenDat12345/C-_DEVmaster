@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "MGN2UsOA89w=",
+  "success": true,
+  "projectFilePath": "C:\\C#-DEVmaster\\Lesson7-devmaster\\BaiTap7_2\\BaiTap7_2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dat70\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

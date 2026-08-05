@@ -7,7 +7,8 @@
             // Khai báo mảng
             byte[] a = new byte[5];
 
-            //nhập mảng
+        //nhập mảng
+        Nhap:
             try
             {
                 for (int i = 0; i <= 5; i++)
@@ -18,11 +19,15 @@
             }
             catch (FormatException ex)
             {
-                Console.WriteLine("Khon gduoc nhap ki tu cho mang so");
+                Console.WriteLine("Khong duoc nhap ki tu cho mang so");
+                Console.WriteLine("Nhap lai tu dau");
+                goto Nhap;
             }
             catch (OverflowException ex)
             {
                 Console.WriteLine("Gia tri nhap vao vuot qua mien 0-255");
+                Console.WriteLine("Nhap lai tu dau");
+                goto Nhap;
             }
             catch (IndexOutOfRangeException ex)
             {

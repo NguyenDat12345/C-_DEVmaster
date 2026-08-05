@@ -15,11 +15,11 @@ namespace Lab7_1
             dealer.Phone = "0123456789";
 
             //in thông tin nhà phân phối
-            Console.WriteLine("Nhà phân phối:");
-            Console.WriteLine($"Tên: {dealer.Name}");
+            Console.WriteLine("Nha phan phoi:");
+            Console.WriteLine($"Ten: {dealer.Name}");
             Console.WriteLine($"Email: {dealer.Email}");
-            Console.WriteLine($"Số điện thoại: {dealer.Phone}");
-            Console.WriteLine();
+            Console.WriteLine($"So dien thoai: {dealer.Phone}");
+            Console.WriteLine("===========================================");
 
             //Tạo mới sản phẩm nằm trong namespace Store
             StoreItem si = new StoreItem();
@@ -30,10 +30,10 @@ namespace Lab7_1
             si.itemPrice = 12000m;
 
             //in thông tin
-            Console.WriteLine("Sản phẩm:");
-            Console.WriteLine($"Mã sản phẩm: {si.itemNo}");
-            Console.WriteLine($"Tên sản phẩm: {si.itemName}");
-            Console.WriteLine($"Giá sản phẩm: {si.itemPrice} VND");
+            Console.WriteLine("San pham:");
+            Console.WriteLine($"Ma san pham: {si.itemNo}");
+            Console.WriteLine($"Ten san pham: {si.itemName}");
+            Console.WriteLine($"Gia san pham: {si.itemPrice} VND");
             Console.WriteLine();
 
             Console.Read();
