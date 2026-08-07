@@ -7,36 +7,49 @@ using System.Threading.Tasks;
 
 namespace Lab8_2
 {
+    class Customer
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+    }
+
+    class Order
+    {
+        public int Id { get; set; }
+        public string Product { get; set; }
+    }
     class Program
     {
         static void Main(string[] args)
         {
-            //khởi tạo customers
+            //khởi tạo Customer
             var customers = new List<Customer>
             {
-                new Customer { ID = 1, Name = "Bill" },
-                new Customer { ID = 2, Name = "Steve" },
-                new Customer { ID = 3, Name = "James" },
-                new Customer { ID = 4, Name = "John" }
+                new Customer { Id = 5, Name = "John" },
+                new Customer { Id = 6, Name = "Jane" },
+                new Customer { Id = 7, Name = "Bob" },
+                new Customer { Id = 8, Name = "Alice" }
             };
-
-            //khởi tạo orders
+            //khởi tạo Order
             var orders = new List<Order>
             {
-                new Order { ID = 1, Product = "Laptop" },
-                new Order { ID = 2, Product = "Tablet" },
-                new Order { ID = 3, Product = "Smartphone" },
-                new Order { ID = 4, Product = "Desktop" }
+                new Order { Id = 5, Product = "Book" },
+                new Order { Id = 6, Product = "Game" },
+                new Order { Id = 7, Product = "Computer" },
+                new Order { Id = 8, Product = "Shirt" }
             };
-
-            //sử dụng truy vấn, join 2 tập dữ liệu dựa trên ID
-            var query = from c in customers join o in orders on c.ID equals o.ID
-                        select new { c.Name, o.Product };
-
-            //hiển thị kết quả
-            foreach (var group in query)
+            //Sử dụng truy van va join 2 tap du lieu dua trên Id
+            var query = from c in customers
+                        join o in orders on c.Id equals o.Id
+                        select new
+                        {
+                            c.Name,
+                            o.Product
+                        };
+            //hiển thị ten khach hang va san pham tuong ung
+            foreach (var item in query)
             {
-                Console.WriteLine("{0} bought {1}", group.Name, group.Product);
+                Console.WriteLine($"{item.Name} bought {item.Product}");
             }
         }
     }

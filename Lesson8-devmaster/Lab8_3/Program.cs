@@ -7,18 +7,19 @@ using Lab8_3;
 
 namespace Lab8_3
 {
+    class Film
+    {
+        public string FilmID { get; set; }
+        public string FilmName { get; set; }
+        public int Price { get; set; }
+        public override string ToString()
+        {
+            return FilmID + ":" + FilmName + ":" + Price;
+        }
+    }
+
     class Program
     {
-        // Phương thức hỗ trợ để hiển thị
-        static void Show<T>(IEnumerable<T> data, string message)
-        {
-            Console.WriteLine(message);
-            foreach (var item in data)
-            {
-                Console.WriteLine(item);
-            }
-        }
-
         static void Main(string[] args)
         {
             //khai báo chung
@@ -91,7 +92,15 @@ namespace Lab8_3
             var sortNum = Numbers.OrderByDescending(x => x).SkipWhile(x => x > 5);
             Show<int>(sortNum, "Sap xep giam dan, lay cac phan tu < 5: ");
 
-
+        }
+        //dinh nghia phuong thuc Generic hien thi du lieu
+        static void Show<T>(IEnumerable<T> data, string message)
+        {
+            Console.WriteLine(message);
+            foreach (var item in data)
+            {
+                Console.WriteLine(item);
+            }
         }
     }
 }

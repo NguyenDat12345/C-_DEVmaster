@@ -13,56 +13,60 @@ namespace Lesson8_devmaster
             //khởi tạo mảng 10 quyển sách
             List<Book> books = new List<Book>
                 {
-                    new Book { ID = "001", Name = "C# Programming", Author = "John Doe", Price = 250, Publisher = "O'Reilly Media", Year = 2022 },
-                    new Book { ID = "002", Name = "Learning LINQ", Author = "Jane Smith", Price = 200, Publisher = "Packt Publishing", Year = 2020 },
-                    new Book { ID = "003", Name = "ASP.NET Core", Author = "Mike Johnson", Price = 300, Publisher = "Apress", Year = 2023 },
-                    new Book { ID = "004", Name = "Entity Framework", Author = "Emily Davis", Price = 220, Publisher = "Packt Publishing", Year = 2021 },
-                    new Book { ID = "005", Name = "Design Patterns", Author = "Chris Brown", Price = 280, Publisher = "Addison-Wesley", Year = 2019 },
-                    new Book { ID = "006", Name = "Clean Code", Author = "Robert C. Martin", Price = 350, Publisher = "Prentice Hall", Year = 2008 },
-                    new Book { ID = "007", Name = "Refactoring", Author = "Martin Fowler", Price = 320, Publisher = "Addison-Wesley", Year = 2018 },
-                    new Book { ID = "008", Name = "The Pragmatic Programmer", Author = "Andrew Hunt & David Thomas", Price = 270, Publisher = "Addison-Wesley", Year = 2019 },
-                    new Book { ID = "009", Name = "Code Complete", Author = "Steve McConnell", Price = 330, Publisher = "Microsoft Press", Year = 2004 },
-                    new Book { ID = "010", Name = "Head First Design Patterns", Author = "Eric Freeman & Elisabeth Robson", Price = 240, Publisher = "O'Reilly Media", Year = 2020 }
+                    new Book { ID = "001", Name = "C# Programming", Author = "John Doe", Price = 3500, Publisher = "O'Reilly Media", Year = 2022 },
+                    new Book { ID = "002", Name = "Learning LINQ", Author = "Jane Smith", Price = 6000, Publisher = "Packt Publishing", Year = 2015 },
+                    new Book { ID = "003", Name = "ASP.NET Core", Author = "Mike Johnson", Price = 5000, Publisher = "Apress", Year = 2023 },
+                    new Book { ID = "004", Name = "Entity Framework", Author = "Emily Davis", Price = 2200, Publisher = "Packt Publishing", Year = 2021 },
+                    new Book { ID = "005", Name = "Design Patterns", Author = "Chris Brown", Price = 1800, Publisher = "Addison-Wesley", Year = 2015 },
+                    new Book { ID = "006", Name = "Clean Code", Author = "Robert C. Martin", Price = 3500, Publisher = "Prentice Hall", Year = 2008 },
+                    new Book { ID = "007", Name = "Refactoring", Author = "Martin Fowler", Price = 900, Publisher = "Addison-Wesley", Year = 2018 },
+                    new Book { ID = "008", Name = "The Pragmatic Programmer", Author = "Andrew Hunt & David Thomas", Price = 950, Publisher = "Addison-Wesley", Year = 2015 },
+                    new Book { ID = "009", Name = "Code Complete", Author = "Steve McConnell", Price = 4500, Publisher = "Microsoft Press", Year = 2004 },
+                    new Book { ID = "010", Name = "Head First Design Patterns", Author = "Eric Freeman & Elisabeth Robson", Price = 2400, Publisher = "O'Reilly Media", Year = 2020 }
                 };
-
-            //dung linq để để hiển thị các quyển sách
-            var query = from b in books select b;
-            foreach (var group in query)
+            //hiển thị tất cả các quyển sách
+            var allBooks = from b in books
+                           select b;
+            Console.WriteLine("All of books:");
+            foreach (var book in allBooks)
             {
-                Console.WriteLine("{0} _ {1} _ {2}", group.ID, group.Name, group.Author);
+                Console.WriteLine($"{book.ID} - {book.Name} - {book.Author} - {book.Price} - {book.Publisher} - {book.Year}");
             }
 
-            //dùng linq để lọc các quyển sách có giá > 250
-            var expensiveBooks = from b in books where b.Price > 250 select b;
-            Console.WriteLine("\nDanh sách sách có giá > 250:");
-            foreach (var book in expensiveBooks)
+            //hiển thị các quyển sách có giá từ 1000 đến 5000
+            var booksInRange = from b in books
+                               where b.Price >= 1000 && b.Price <= 5000
+                               select b;
+            Console.WriteLine("\n Books priced between 1000 and 5000 :");
+            foreach (var book in booksInRange)
             {
-                Console.WriteLine("{0} - {1} - {2} - {3}", book.ID, book.Name, book.Author, book.Price);
+                Console.WriteLine($"{book.ID} - {book.Name} - {book.Author} - {book.Price} - {book.Publisher} - {book.Year}");
             }
 
-            // dùng linq để lấy sách xuất bản năm 2020
-            var bookYear = from b in books where b.Year == 2020 select b;
-            Console.WriteLine("\nSách xuất bản năm 2020:");
-            foreach (var book in bookYear)
+            //hiển thị các quyển sách xuất bản từ năm 2015
+            var books2015 = from b in books
+                            where b.Year >= 2015
+                            select b;
+            Console.WriteLine("\n Books published after 2015 :");
+            foreach (var book in books2015)
             {
-                Console.WriteLine("{0} - {1} - {2} - {3}", book.ID, book.Name, book.Author, book.Year);
+                Console.WriteLine($"{book.ID} - {book.Name} - {book.Author} - {book.Price} - {book.Publisher} - {book.Year}");
             }
+            //hiển thị các quyển sách có tên chứa từ "code"
+            var booksCode = from b in books
+                            where b.Name.ToLower().Contains("code")
+                            select b;
+            Console.WriteLine("\n Books with 'code' in the name :");
+            foreach (var book in booksCode)
+            {
+                Console.WriteLine($"{book.ID} - {book.Name} - {book.Author} - {book.Price} - {book.Publisher} - {book.Year}");
+            }
+            //đếm tât cả các quyển sách cuẩ nhà xuất bản "O'Reilly Media"
+            var count = (from b in books
+                         where b.Publisher == "O'Reilly Media"
+                         select b).Count();
+            Console.WriteLine($"\n Number of books published by O'Reilly Media: {count}");
 
-            // lấy sách có tên chứa từ "Code"
-            var bookname = from b in books where b.Name.Contains("Code") select b;
-            Console.WriteLine("\nSách có tên chứa từ 'Code':");
-            foreach (var book in bookname)
-            {
-                Console.WriteLine("{0} - {1} - {2}", book.ID, book.Name, book.Author);
-            }
-
-            // lấy những quyển nhà xuất bản "Addison-Wesley"
-            var publisherBooks = from b in books where b.Publisher == "Addison-Wesley" select b;
-            Console.WriteLine("\nSách của nhà xuất bản 'Addison-Wesley':");
-            foreach (var book in publisherBooks)
-            {
-                Console.WriteLine("{0} - {1} - {2} - {3}", book.ID, book.Name, book.Author, book.Publisher);
-            }
         }
     }
 }

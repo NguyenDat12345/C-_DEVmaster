@@ -1,0 +1,15 @@
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\bin\Debug\net8.0\BaiTap8_1.exe
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\bin\Debug\net8.0\BaiTap8_1.deps.json
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\bin\Debug\net8.0\BaiTap8_1.runtimeconfig.json
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\bin\Debug\net8.0\BaiTap8_1.dll
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\bin\Debug\net8.0\BaiTap8_1.pdb
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\BaiTap8_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\BaiTap8_1.AssemblyInfoInputs.cache
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\BaiTap8_1.AssemblyInfo.cs
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\BaiTap8_1.csproj.CoreCompileInputs.cache
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\BaiTap8_1.sourcelink.json
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\BaiTap8_1.dll
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\refint\BaiTap8_1.dll
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\BaiTap8_1.pdb
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\BaiTap8_1.genruntimeconfig.cache
+C:\C#-DEVmaster\Lesson8-devmaster\Lesson8-devmaster\obj\Debug\net8.0\ref\BaiTap8_1.dll

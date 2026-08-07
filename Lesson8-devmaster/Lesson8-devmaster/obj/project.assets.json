@@ -105,9 +105,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\Lesson8-devmaster.csproj",
-      "projectName": "Lesson8-devmaster",
-      "projectPath": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\Lesson8-devmaster.csproj",
+      "projectUniqueName": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\BaiTap8_1.csproj",
+      "projectName": "BaiTap8_1",
+      "projectPath": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\BaiTap8_1.csproj",
       "packagesPath": "C:\\Users\\dat70\\.nuget\\packages\\",
       "outputPath": "C:\\C#-DEVmaster\\Lesson8-devmaster\\Lesson8-devmaster\\obj\\",
       "projectStyle": "PackageReference",

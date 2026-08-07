@@ -10,48 +10,47 @@ namespace Lab8_1
         /// <param name="args"></param>
         static void Main(string[] args)
         {
-            //khởi tạo tập dữ liệu
-            string[] data = { "Bill", "Steve", "James", "Mohan", "John" };
-
+            //khởi tạo dư liệu
+            string[] data = { "To", "ve", "hon", "nguoi", "thi", "se",
+                "tro", "thanh", "ke", "thu", "cua", "ta", "Chiu", "nhuong", "nguoi", "thi", 
+                "nguoi", "se", "la", "ban", "cua", "ta"};
             //truy vấn dữ liệu
             IEnumerable<string> result1 = from m in data select m;
-
             //hiển thị kết quả
-            Console.WriteLine("Danh sách tên trong mảng data:");
+            Console.WriteLine("Hien thi tat ca ket qua: ");
             foreach (var item in result1)
             {
-                Console.WriteLine(item + " ");
+                Console.WriteLine(item);
             }
-
-            //truy vấn theo điều kiện lấy các từ là Bill
-            IEnumerable<string> result2 = from m in data where m.Equals("Bill") select m;
-
+            //truy van dữ liệu theo dieu kien lay cac tu là "nguoi"
+            IEnumerable<string> result2 = from m in data 
+                                          where m.Equals("nguoi") 
+                                          select m;
             //hiển thị kết quả
-            Console.WriteLine("\nDanh sách tên trong mảng data bằng 'Bill':");
+            Console.WriteLine("\nHien thi cac tu la 'nguoi': ");
             foreach (var item in result2)
             {
-                Console.WriteLine(item + " ");
+                Console.WriteLine(item);
             }
-
-            //sắp xếp dữ liệu
+            //sap xep du lieu 
             IEnumerable<string> result3 = from m in data orderby m select m;
-
             //hiển thị kết quả
-            Console.WriteLine("\nDanh sách tên trong mảng data sau khi sắp xếp:");
+            Console.WriteLine("\nHien thi tat ca ket qua sap xep: ");
             foreach (var item in result3)
             {
                 Console.WriteLine(item + " ");
             }
-
-            //lấy tập dữ liệu mới
-            var result4 = from m in data select new { Thuong = m.ToLower(), Hoa = m.ToUpper() };
-
+            //lay tap du lieu moi
+            var result4 = from m in data
+                          select new
+                          { Thuong = m.ToLower(), Hoa = m.ToUpper() };
             //hiển thị kết quả
-            Console.WriteLine("\nDanh sách tên trong mảng data sau khi chuyển đổi:");
+            Console.WriteLine("\nHien thi tat ca ket qua moi: ");
             foreach (var item in result4)
             {
-                Console.WriteLine("Thường: " + item.Thuong + ", Hoa: " + item.Hoa);
+                Console.WriteLine(item.Thuong + " - " + item.Hoa);
             }
+
         }
     }
 }
