@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BaiTapBoSung": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

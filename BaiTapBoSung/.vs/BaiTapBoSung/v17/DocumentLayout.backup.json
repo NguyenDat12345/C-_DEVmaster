@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#-DEVmaster\\BaiTapBoSung\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36159903-EB0B-400C-B159-FD5CEC53EEA0}|BaiTapBoSung\\BaiTapBoSung.csproj|c:\\c#-devmaster\\baitapbosung\\baitapbosung\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36159903-EB0B-400C-B159-FD5CEC53EEA0}|BaiTapBoSung\\BaiTapBoSung.csproj|solutionrelative:baitapbosung\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36159903-EB0B-400C-B159-FD5CEC53EEA0}|BaiTapBoSung\\BaiTapBoSung.csproj|c:\\c#-devmaster\\baitapbosung\\baitapbosung\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36159903-EB0B-400C-B159-FD5CEC53EEA0}|BaiTapBoSung\\BaiTapBoSung.csproj|solutionrelative:baitapbosung\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36159903-EB0B-400C-B159-FD5CEC53EEA0}|BaiTapBoSung\\BaiTapBoSung.csproj|c:\\c#-devmaster\\baitapbosung\\baitapbosung\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36159903-EB0B-400C-B159-FD5CEC53EEA0}|BaiTapBoSung\\BaiTapBoSung.csproj|solutionrelative:baitapbosung\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36159903-EB0B-400C-B159-FD5CEC53EEA0}|BaiTapBoSung\\BaiTapBoSung.csproj|c:\\c#-devmaster\\baitapbosung\\baitapbosung\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36159903-EB0B-400C-B159-FD5CEC53EEA0}|BaiTapBoSung\\BaiTapBoSung.csproj|solutionrelative:baitapbosung\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\BaiTapBoSung\\BaiTapBoSung\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "BaiTapBoSung\\ProductRepository.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\BaiTapBoSung\\BaiTapBoSung\\ProductRepository.cs",
+              "RelativeToolTip": "BaiTapBoSung\\ProductRepository.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAA3wAYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T14:02:06.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\BaiTapBoSung\\BaiTapBoSung\\IRepository.cs",
+              "RelativeDocumentMoniker": "BaiTapBoSung\\IRepository.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\BaiTapBoSung\\BaiTapBoSung\\IRepository.cs",
+              "RelativeToolTip": "BaiTapBoSung\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T14:01:26.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\BaiTapBoSung\\BaiTapBoSung\\Product.cs",
+              "RelativeDocumentMoniker": "BaiTapBoSung\\Product.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\BaiTapBoSung\\BaiTapBoSung\\Product.cs",
+              "RelativeToolTip": "BaiTapBoSung\\Product.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T13:59:35.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#-DEVmaster\\BaiTapBoSung\\BaiTapBoSung\\Program.cs",
+              "RelativeDocumentMoniker": "BaiTapBoSung\\Program.cs",
+              "ToolTip": "C:\\C#-DEVmaster\\BaiTapBoSung\\BaiTapBoSung\\Program.cs*",
+              "RelativeToolTip": "BaiTapBoSung\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T13:54:57.842Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

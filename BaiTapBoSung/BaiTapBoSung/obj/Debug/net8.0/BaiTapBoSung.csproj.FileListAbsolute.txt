@@ -1,0 +1,15 @@
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\bin\Debug\net8.0\BaiTapBoSung.exe
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\bin\Debug\net8.0\BaiTapBoSung.deps.json
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\bin\Debug\net8.0\BaiTapBoSung.runtimeconfig.json
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\bin\Debug\net8.0\BaiTapBoSung.dll
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\bin\Debug\net8.0\BaiTapBoSung.pdb
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\BaiTapBoSung.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\BaiTapBoSung.AssemblyInfoInputs.cache
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\BaiTapBoSung.AssemblyInfo.cs
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\BaiTapBoSung.csproj.CoreCompileInputs.cache
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\BaiTapBoSung.sourcelink.json
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\BaiTapBoSung.dll
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\refint\BaiTapBoSung.dll
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\BaiTapBoSung.pdb
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\BaiTapBoSung.genruntimeconfig.cache
+C:\C#-DEVmaster\BaiTapBoSung\BaiTapBoSung\obj\Debug\net8.0\ref\BaiTapBoSung.dll
